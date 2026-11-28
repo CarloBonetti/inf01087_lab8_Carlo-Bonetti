@@ -1,0 +1,9 @@
+PROMPTS UTILIZADOS:
+
+1. "O que é uma função na computação?"
+
+2. "Considere que você é um professor universitário de ciência da computação e precisa explicar para um calouro do primeiro semestre o que são funções, suas principais características e como utilizá-las. Para isso, escreva um texto simples, mas completo, e inclua diagramas visuais."
+
+3. "Faça um programa que receba dois números e mostre o produto."
+
+4. "Faça, em C, um programa que receba dois números inteiros e mostre o produto. Adicione comentários explicativos e liste possíveis erros ou limitações do código."
